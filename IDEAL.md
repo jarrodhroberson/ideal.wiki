@@ -7,7 +7,7 @@ This is an experiment in creating an idealized syntax and grammar for a general 
 <dt>Declarative:</dt><dd>you declare how things should be not how they should be done</dd>
 <dt>Explicit:</dt><dd>explicit is better than implicit</dd>
 <dt>Abstract:</dt><dd>the result is an abstract syntax and grammar, it is not domain specific</dd>
-Language
+<dt>Language</dt>
 </dl>
 IDEAL is basically an metadata language for programming.
 
