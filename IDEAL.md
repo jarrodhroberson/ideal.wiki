@@ -4,9 +4,9 @@ This is an experiment in creating an idealized syntax and grammar for a general 
 
 <dl>
 <dt>Immutable:</dt><dd>data is immutable, just like the real world.</dd>
-Declarative: you declare how things should be not how they should be done
-Explicit: explicit is better than implicit
-Abstract: the result is an abstract syntax and grammar, it is not domain specific
+<dt>Declarative:</dt><dd>you declare how things should be not how they should be done</dd>
+<dt>Explicit:</dt><dd>explicit is better than implicit</dd>
+<dt>Abstract:</dt><dd>the result is an abstract syntax and grammar, it is not domain specific</dd>
 Language
 </dl>
 IDEAL is basically an metadata language for programming.
