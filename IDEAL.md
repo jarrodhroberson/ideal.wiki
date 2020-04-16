@@ -33,6 +33,7 @@ IDEAL will try and address this with specializations for expression of the data 
 ## Principles
 
 1. Data is immutable.
+1. Data is strongly explicitly typed.
 1. State is a temporal representation of Data.
 1. Logic is what creates new State.
 1. Logic is declarative.
