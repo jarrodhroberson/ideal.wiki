@@ -2,12 +2,13 @@
 
 This is an experiment in creating an idealized syntax and grammar for a general purpose programming language.
 
-Immutable: data is immutable, just like the real world. 
+<dl>
+<dt>Immutable:</dt><dd>data is immutable, just like the real world.</dd>
 Declarative: you declare how things should be not how they should be done
 Explicit: explicit is better than implicit
 Abstract: the result is an abstract syntax and grammar, it is not domain specific
 Language
-
+</dl>
 IDEAL is basically an metadata language for programming.
 
 ## Motivation
